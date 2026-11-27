@@ -193,13 +193,6 @@ mise run integration       # live-тесты НСПД (расходуют зап
 - Ошибки — через `errors.Is`/`errors.As`.
 - Автогенерация из закоммиченного снапшота, без запросов к сайту.
 
-## Происхождение
-
-Проект — переписывание Python-библиотеки
-[`pynspd`](https://github.com/yazmolod/pynspd) (Aleksandr Litovchenko, MIT) на
-Go. Контракт с НСПД взят из `pynspd`; исходный код остаётся в `pynspd/` как
-источник для сверки и исключён из git.
-
 ## Лицензия
 
 MIT, см. [LICENSE](LICENSE).
