@@ -22,5 +22,9 @@ run = "golangci-lint run ./..."
 [tasks.generate]
 run = "go generate ./..."
 
+[tasks.schema-update]
+description = "Fetch NSPD schemas and regenerate Go code"
+run = "go run ./internal/autogen -fetch && go generate ./nspd"
+
 [tasks.check-generated]
 run = "cd nspd && go run github.com/lensgolda/gonspd/internal/autogen -check"

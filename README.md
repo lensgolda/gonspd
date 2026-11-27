@@ -169,12 +169,42 @@ if errors.As(err, &responseErr) {
 Данные (`internal/autogen/snapshot.json`) отделены от генератора:
 
 ```shell
-mise run generate          # go generate ./nspd
+mise run generate          # go generate ./nspd (офлайн, из снапшота)
 mise run check-generated   # проверка актуальности для CI
 ```
 
 Сгенерированные файлы: `nspd/options_autogen.go`, `nspd/layers_autogen.go`,
 `nspd/layer_titles_autogen.go`.
+
+### Обновление схем
+
+`mise run generate` не ходит в НСПД — он лишь пересобирает код из снапшота.
+Когда на сайте меняются слои или карточки, сначала обновите снапшот:
+
+```shell
+mise run schema-update   # go run ./internal/autogen -fetch && go generate ./nspd
+mise run test
+mise run lint
+```
+
+`-fetch` запрашивает:
+
+- `GET /api/geoportal/v1/layers-theme-tree?themeId=1` — дерево слоёв;
+- `GET /api/geoportal/v1/geom-card-display-settings/{categoryId}` — карточку
+  для каждой категории.
+
+По умолчанию не чаще одного запроса в секунду (`-rate 1`); `-rate 0` отключает
+лимитер. Если в дереве нет `geometryType`, берётся значение из текущего
+снапшота по `layerId`, иначе `POLYGON` с предупреждением в `stderr`. Запись
+атомарная, порядок детерминированный (слои по `categoryId`/`layerId`).
+
+Обычный CI проверяет только согласованность `snapshot.json` и сгенерированного
+кода, но не изменения на сайте. Ручной workflow `schema-update` делает
+`-fetch → generate → test → PR`; если GitHub Actions блокируется НСПД,
+запускайте `mise run schema-update` локально или на self-hosted runner.
+
+Обновление схем — обычный diff: удалённые/переименованные поля ломают
+типизированный доступ, поэтому изменения ревьюятся и версионируются.
 
 ## Разработка
 

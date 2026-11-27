@@ -4,6 +4,11 @@
 // generation is deterministic and offline. Run it with:
 //
 //	go generate ./nspd
+//
+// Refresh the snapshot from NSPD and regenerate:
+//
+//	go run ./internal/autogen -fetch
+//	go generate ./nspd
 package main
 
 import (
@@ -80,7 +85,17 @@ type layerView struct {
 
 func main() {
 	check := flag.Bool("check", false, "verify that generated files are up to date")
+	fetch := flag.Bool("fetch", false, "fetch the schema snapshot from NSPD and write it to -snapshot")
+	snapshotPath := flag.String("snapshot", "internal/autogen/snapshot.json", "snapshot path used by -fetch, relative to the current directory")
+	rate := flag.Float64("rate", 1, "maximum NSPD requests per second for -fetch; 0 disables the limiter")
 	flag.Parse()
+
+	if *fetch {
+		if err := runFetch(*snapshotPath, *rate); err != nil {
+			fail("fetch: %v", err)
+		}
+		return
+	}
 
 	raw, err := snapshotFS.ReadFile("snapshot.json")
 	if err != nil {
