@@ -1,6 +1,6 @@
 # gonspd
 
-Go-клиент для [НСПД](https://nspd.gov.ru) (ex-ПКК) — переписывание
+Go-клиент для [НСПД](https://nspd.gov.ru) — порт
 [`pynspd`](https://github.com/yazmolod/pynspd) на Go.
 
 Контракт — HTTP-протокол НСПД: эндпоинты, параметры, заголовки, коды ответов,
