@@ -1,0 +1,29 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: jdx/mise-action@v2
+        with:
+          install: true
+          cache: true
+      - name: Vet
+        run: mise x -- go vet ./...
+      - name: Lint
+        run: mise x -- golangci-lint run ./...
+      - name: Test
+        run: mise x -- go test ./...
+      - name: Verify generated code
+        run: |
+          cd nspd
+          mise x -- go run github.com/lensgolda/gonspd/internal/autogen -check

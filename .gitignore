@@ -1,0 +1,12 @@
+# Python library kept as the rewrite source of truth
+pynspd/
+
+# mise
+.mise/
+
+# Go build/test artifacts
+/bin/
+/dist/
+*.test
+*.out
+coverage.html

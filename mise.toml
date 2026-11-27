@@ -1,0 +1,26 @@
+[tools]
+go = "1.27"
+golangci-lint = "2.15.0"
+
+[env]
+# Pure-Go build: no cgo (wgs84 reprojection, no PROJ).
+CGO_ENABLED = "0"
+GOFLAGS = "-trimpath"
+# Runtime config examples (do not enable by default):
+# GONSPD_TIMEOUT = "30"
+# GONSPD_PROXY = "http://127.0.0.1:8080"
+
+[tasks.test]
+run = "go test ./..."
+
+[tasks.integration]
+run = "go test -tags=integration ./nspd"
+
+[tasks.lint]
+run = "golangci-lint run ./..."
+
+[tasks.generate]
+run = "go generate ./..."
+
+[tasks.check-generated]
+run = "cd nspd && go run github.com/lensgolda/gonspd/internal/autogen -check"

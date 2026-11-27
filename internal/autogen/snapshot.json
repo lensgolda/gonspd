@@ -1,0 +1,1886 @@
+{
+  "layers": [
+    {
+      "title": "Земельные участки из ЕГРН",
+      "layerTreeId": 72,
+      "layerId": 36048,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Росреестр: Земельные участки ЕГРН",
+      "layerVisibleByDefault": false,
+      "categoryId": 36368
+    },
+    {
+      "title": "Кадастровая стоимость объекта",
+      "layerTreeId": 69,
+      "layerId": 37236,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Росреестр: Земельные участки ЕГРН. Кадастровая стоимость Тепловая карта",
+      "layerVisibleByDefault": false,
+      "categoryId": 36368
+    },
+    {
+      "title": "Удельный показатель кадастровой стоимости",
+      "layerTreeId": 70,
+      "layerId": 37758,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Росреестр: Земельные участки ЕГРН. Удельный Показатель Кадастровой Стоимости Тепловая карта",
+      "layerVisibleByDefault": false,
+      "categoryId": 36368
+    },
+    {
+      "title": "Здания",
+      "layerTreeId": 29,
+      "layerId": 36049,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Росреестр: Здания ЕГРН",
+      "layerVisibleByDefault": false,
+      "categoryId": 36369
+    },
+    {
+      "title": "Кадастровые кварталы",
+      "layerTreeId": 5,
+      "layerId": 36071,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "ЕГРН. Кадастровые кварталы",
+      "layerVisibleByDefault": false,
+      "categoryId": 36381
+    },
+    {
+      "title": "Кадастровые районы ",
+      "layerTreeId": 5873,
+      "layerId": 36070,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "ЕГРН. Кадастровые районы",
+      "layerVisibleByDefault": false,
+      "categoryId": 36382
+    },
+    {
+      "title": "Сооружения",
+      "layerTreeId": 30,
+      "layerId": 36328,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Росреестр: Сооружения ЕГРН",
+      "layerVisibleByDefault": false,
+      "categoryId": 36383
+    },
+    {
+      "title": "Объекты незавершенного строительства",
+      "layerTreeId": 31,
+      "layerId": 36329,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Росреестр: Объекты незавершённого строительства ЕГРН",
+      "layerVisibleByDefault": false,
+      "categoryId": 36384
+    },
+    {
+      "title": "ЗОУИТ объектов культурного наследия",
+      "layerTreeId": 39,
+      "layerId": 37577,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "ЗОУИТ объектов культурного наследия",
+      "layerVisibleByDefault": false,
+      "categoryId": 36940
+    },
+    {
+      "title": "ЗОУИТ объектов энергетики, связи, транспорта",
+      "layerTreeId": 40,
+      "layerId": 37578,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "ЗОУИТ объектов энергетики, связи, транспорта",
+      "layerVisibleByDefault": false,
+      "categoryId": 36940
+    },
+    {
+      "title": "ЗОУИТ охраняемых объектов и безопасности",
+      "layerTreeId": 42,
+      "layerId": 37579,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "ЗОУИТ охраняемых объектов и безопасности",
+      "layerVisibleByDefault": false,
+      "categoryId": 36940
+    },
+    {
+      "title": "ЗОУИТ природных территорий",
+      "layerTreeId": 41,
+      "layerId": 37580,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "ЗОУИТ природных территорий",
+      "layerVisibleByDefault": false,
+      "categoryId": 36940
+    },
+    {
+      "title": "Иные ЗОУИТ",
+      "layerTreeId": 43,
+      "layerId": 37581,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Иные ЗОУИТ",
+      "layerVisibleByDefault": false,
+      "categoryId": 36940
+    },
+    {
+      "title": "Земельные участки, образуемые по проекту межевания территории",
+      "layerTreeId": 21,
+      "layerId": 36473,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Земельные участки, образуемые по проекту межевания территории (полигональный)",
+      "layerVisibleByDefault": false,
+      "categoryId": 37158
+    },
+    {
+      "title": "Кадастровые округа",
+      "layerTreeId": 3,
+      "layerId": 36945,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "ЕГРН. Кадастровые округа",
+      "layerVisibleByDefault": false,
+      "categoryId": 38030
+    },
+    {
+      "title": "Красные линии ",
+      "layerTreeId": 46,
+      "layerId": 879243,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Красные линии ПКК",
+      "layerVisibleByDefault": false,
+      "categoryId": 38942
+    },
+    {
+      "title": "Земельные участки, образуемые по схеме расположения земельного участка",
+      "layerTreeId": 22,
+      "layerId": 37294,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Схемы расположения земельных участков",
+      "layerVisibleByDefault": false,
+      "categoryId": 38943
+    },
+    {
+      "title": "Территория проведения мероприятий по ликвидации накопленного вреда окружающей среде, образовавшегося в результате производства химической продукции в г. Усолье-Сибирское Иркутской области",
+      "layerTreeId": 64,
+      "layerId": 37295,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Территория проведения мероприятий по ликвидации накопленного вреда окружающей среде, образовавшегося в результате производства химической продукции в г. Усолье-Сибирское Иркутской области",
+      "layerVisibleByDefault": false,
+      "categoryId": 38944
+    },
+    {
+      "title": "Водная эрозия",
+      "layerTreeId": 33357,
+      "layerId": 872153,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Водная эрозия",
+      "layerVisibleByDefault": false,
+      "categoryId": 38967
+    },
+    {
+      "title": "Линейная эрозия",
+      "layerTreeId": 33358,
+      "layerId": 872155,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Линейная эрозия",
+      "layerVisibleByDefault": false,
+      "categoryId": 38967
+    },
+    {
+      "title": "Ветровая эрозия",
+      "layerTreeId": 33359,
+      "layerId": 872164,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Ветровая эрозия",
+      "layerVisibleByDefault": false,
+      "categoryId": 38967
+    },
+    {
+      "title": "Опустынивание",
+      "layerTreeId": 33360,
+      "layerId": 872182,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Опустынивание",
+      "layerVisibleByDefault": false,
+      "categoryId": 38967
+    },
+    {
+      "title": "Переувлажнение",
+      "layerTreeId": 33361,
+      "layerId": 872183,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Переувлажнение",
+      "layerVisibleByDefault": false,
+      "categoryId": 38967
+    },
+    {
+      "title": "Подтопление",
+      "layerTreeId": 33362,
+      "layerId": 872202,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Подтопление",
+      "layerVisibleByDefault": false,
+      "categoryId": 38967
+    },
+    {
+      "title": "Заболачивание",
+      "layerTreeId": 33363,
+      "layerId": 872203,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Заболачивание",
+      "layerVisibleByDefault": false,
+      "categoryId": 38967
+    },
+    {
+      "title": "Затопление",
+      "layerTreeId": 33364,
+      "layerId": 872205,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Затопление",
+      "layerVisibleByDefault": false,
+      "categoryId": 38967
+    },
+    {
+      "title": "Захламление",
+      "layerTreeId": 33365,
+      "layerId": 872206,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Захламление",
+      "layerVisibleByDefault": false,
+      "categoryId": 38967
+    },
+    {
+      "title": "Обвально-осыпные и оползневые процессы",
+      "layerTreeId": 33366,
+      "layerId": 872210,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Обвально-осыпные и оползневые процессы",
+      "layerVisibleByDefault": false,
+      "categoryId": 38967
+    },
+    {
+      "title": "Абразия",
+      "layerTreeId": 33367,
+      "layerId": 872211,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Абразия",
+      "layerVisibleByDefault": false,
+      "categoryId": 38967
+    },
+    {
+      "title": "Иные нарушенные земли ",
+      "layerTreeId": 33368,
+      "layerId": 872212,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Иные нарушенные земли",
+      "layerVisibleByDefault": false,
+      "categoryId": 38967
+    },
+    {
+      "title": "Нарушенные земли при наземном строительстве ",
+      "layerTreeId": 33369,
+      "layerId": 872213,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Нарушенные земли при наземном строительстве",
+      "layerVisibleByDefault": false,
+      "categoryId": 38967
+    },
+    {
+      "title": "Нарушенные земли при гидротехническом строительстве",
+      "layerTreeId": 33370,
+      "layerId": 872216,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Нарушенные земли при гидротехническом строительстве",
+      "layerVisibleByDefault": false,
+      "categoryId": 38967
+    },
+    {
+      "title": "Нарушенные земли при недропользовании",
+      "layerTreeId": 33371,
+      "layerId": 872217,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Нарушенные земли при недропользовании",
+      "layerVisibleByDefault": false,
+      "categoryId": 38967
+    },
+    {
+      "title": "Нарушенные земли при промышленном лесопользовании",
+      "layerTreeId": 33372,
+      "layerId": 872218,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Нарушенные земли при промышленном лесопользовании",
+      "layerVisibleByDefault": false,
+      "categoryId": 38967
+    },
+    {
+      "title": "Нарушенные земли при сельскохозяйственном освоении",
+      "layerTreeId": 33373,
+      "layerId": 872219,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Нарушенные земли при сельскохозяйственном освоении",
+      "layerVisibleByDefault": false,
+      "categoryId": 38967
+    },
+    {
+      "title": "Нарушенные земли при проведении геологоразведочных, испытательных, эксплуатационных и иных работ",
+      "layerTreeId": 33374,
+      "layerId": 872220,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Нарушенные земли при проведении геологоразведочных, испытательных, эксплуатационных и иных работ",
+      "layerVisibleByDefault": false,
+      "categoryId": 38967
+    },
+    {
+      "title": "Нарушенные земли при складировании и захоронении промышленных отходов, загрязнение земель",
+      "layerTreeId": 33375,
+      "layerId": 872221,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Нарушенные земли при складировании и захоронении промышленных отходов, загрязнение земель",
+      "layerVisibleByDefault": false,
+      "categoryId": 38967
+    },
+    {
+      "title": "Гари",
+      "layerTreeId": 33376,
+      "layerId": 872222,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Гари",
+      "layerVisibleByDefault": false,
+      "categoryId": 38967
+    },
+    {
+      "title": "Негативный процесс отсутствует",
+      "layerTreeId": 33377,
+      "layerId": 872224,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Негативный процесс отсутствует",
+      "layerVisibleByDefault": false,
+      "categoryId": 38967
+    },
+    {
+      "title": "Засоление",
+      "layerTreeId": 33378,
+      "layerId": 872262,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Засоление",
+      "layerVisibleByDefault": false,
+      "categoryId": 38967
+    },
+    {
+      "title": "Земельные участки, свободные от прав третьих лиц",
+      "layerTreeId": 24,
+      "layerId": 37298,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Земельные участки свободные от прав третьих лиц",
+      "layerVisibleByDefault": false,
+      "categoryId": 38979
+    },
+    {
+      "title": "Земельные участки, выставленные на аукцион ",
+      "layerTreeId": 23,
+      "layerId": 37299,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Земельные участки, выставленные на аукцион",
+      "layerVisibleByDefault": false,
+      "categoryId": 38981
+    },
+    {
+      "title": "Государственная граница Российской Федерации",
+      "layerTreeId": 7,
+      "layerId": 37313,
+      "layerType": "wms",
+      "geometryType": "LINESTRING",
+      "layerName": "Государственная граница Российской Федерации",
+      "layerVisibleByDefault": false,
+      "categoryId": 38998
+    },
+    {
+      "title": "Территории выполнения комплексных кадастровых работ",
+      "layerTreeId": 66,
+      "layerId": 37430,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "ЕГРН.Территории выполнения комплексных кадастровых работ",
+      "layerVisibleByDefault": false,
+      "categoryId": 39228
+    },
+    {
+      "title": "Единые недвижимые комплексы",
+      "layerTreeId": 35,
+      "layerId": 37433,
+      "layerType": "wms",
+      "geometryType": "POINT",
+      "layerName": "Единые недвижимые комплексы",
+      "layerVisibleByDefault": false,
+      "categoryId": 39663
+    },
+    {
+      "title": "Предприятие как имущественный комплекс",
+      "layerTreeId": 36,
+      "layerId": 37434,
+      "layerType": "wms",
+      "geometryType": "POINT",
+      "layerName": "Предприятие как имущественный комплекс",
+      "layerVisibleByDefault": false,
+      "categoryId": 39664
+    },
+    {
+      "title": "Субъекты Российской Федерации (линии)",
+      "layerTreeId": 42807,
+      "layerId": 875815,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Субъекты Российской Федерации (линии)",
+      "layerVisibleByDefault": false,
+      "categoryId": 472796
+    },
+    {
+      "title": "Субъекты Российской Федерации (полигоны)",
+      "layerTreeId": 42808,
+      "layerId": 875817,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Субъекты Российской Федерации (полигоны)",
+      "layerVisibleByDefault": false,
+      "categoryId": 472798
+    },
+    {
+      "title": "Муниципальные образования (полигональный)",
+      "layerTreeId": 42836,
+      "layerId": 875819,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Муниципальные образования (полигональный)",
+      "layerVisibleByDefault": false,
+      "categoryId": 472800
+    },
+    {
+      "title": "Муниципальные образования (линейный)",
+      "layerTreeId": 42837,
+      "layerId": 875824,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Муниципальные образования (линейный)",
+      "layerVisibleByDefault": false,
+      "categoryId": 472805
+    },
+    {
+      "title": "Населённые пункты (полигоны)",
+      "layerTreeId": 42857,
+      "layerId": 875831,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Населённые пункты (полигоны)",
+      "layerVisibleByDefault": false,
+      "categoryId": 472812
+    },
+    {
+      "title": "Береговые линии (границы водных объектов) (полигональный)",
+      "layerTreeId": 42864,
+      "layerId": 875832,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Береговые линии (границы водных объектов) (полигональный)",
+      "layerVisibleByDefault": false,
+      "categoryId": 472813
+    },
+    {
+      "title": "Береговые линии (границы водных объектов)(линейный)",
+      "layerTreeId": 42865,
+      "layerId": 875835,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Береговые линии (границы водных объектов) (линейный)",
+      "layerVisibleByDefault": false,
+      "categoryId": 472816
+    },
+    {
+      "title": "Территориальные зоны",
+      "layerTreeId": 44234,
+      "layerId": 875838,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Территориальные зоны",
+      "layerVisibleByDefault": false,
+      "categoryId": 472819
+    },
+    {
+      "title": "Территории объектов культурного наследия",
+      "layerTreeId": 44235,
+      "layerId": 875840,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Территории объекта культурного наследия",
+      "layerVisibleByDefault": false,
+      "categoryId": 472820
+    },
+    {
+      "title": "Особо охраняемые природные территории ",
+      "layerTreeId": 44236,
+      "layerId": 875845,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Особо охраняемые природные территории",
+      "layerVisibleByDefault": false,
+      "categoryId": 472825
+    },
+    {
+      "title": "Особые экономические зоны",
+      "layerTreeId": 44237,
+      "layerId": 875846,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Особые экономические зоны",
+      "layerVisibleByDefault": false,
+      "categoryId": 472826
+    },
+    {
+      "title": "Охотничьи угодья",
+      "layerTreeId": 44238,
+      "layerId": 875847,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Охотничьи угодья",
+      "layerVisibleByDefault": false,
+      "categoryId": 472827
+    },
+    {
+      "title": "Территории опережающего развития",
+      "layerTreeId": 44239,
+      "layerId": 875848,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Территории опережающего развития",
+      "layerVisibleByDefault": false,
+      "categoryId": 472828
+    },
+    {
+      "title": "Игорные зоны",
+      "layerTreeId": 44240,
+      "layerId": 875865,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Игорные зоны",
+      "layerVisibleByDefault": false,
+      "categoryId": 472846
+    },
+    {
+      "title": "Лесничества",
+      "layerTreeId": 44241,
+      "layerId": 875866,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Лесничества",
+      "layerVisibleByDefault": false,
+      "categoryId": 472847
+    },
+    {
+      "title": "Граница лесопарка",
+      "layerTreeId": 42872,
+      "layerId": 875874,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Граница лесопарка",
+      "layerVisibleByDefault": false,
+      "categoryId": 472853
+    },
+    {
+      "title": "Населённые пункты (линии)",
+      "layerTreeId": 42858,
+      "layerId": 875882,
+      "layerType": "wms",
+      "geometryType": "POLYGON",
+      "layerName": "Населённые пункты (линии)",
+      "layerVisibleByDefault": false,
+      "categoryId": 472860
+    }
+  ],
+  "options": {
+    "36368": {
+      "titleKey": "cad_num",
+      "fields": [
+        {
+          "name": "land_record_type",
+          "type": "str",
+          "title": "Вид объекта недвижимости"
+        },
+        {
+          "name": "land_record_subtype",
+          "type": "str",
+          "title": "Вид земельного участка"
+        },
+        {
+          "name": "land_record_reg_date",
+          "type": "datetime",
+          "title": "Дата присвоения"
+        },
+        {
+          "name": "cad_num",
+          "type": "str",
+          "title": "Кадастровый номер"
+        },
+        {
+          "name": "quarter_cad_number",
+          "type": "str",
+          "title": "Кадастровый квартал"
+        },
+        {
+          "name": "readable_address",
+          "type": "str",
+          "title": "Адрес"
+        },
+        {
+          "name": "specified_area",
+          "type": "float",
+          "title": "Площадь уточненная (кв. м)"
+        },
+        {
+          "name": "declared_area",
+          "type": "float",
+          "title": "Площадь декларированная (кв. м)"
+        },
+        {
+          "name": "area",
+          "type": "float",
+          "title": "Площадь (кв. м)"
+        },
+        {
+          "name": "status",
+          "type": "str",
+          "title": "Статус"
+        },
+        {
+          "name": "land_record_category_type",
+          "type": "str",
+          "title": "Категория земель"
+        },
+        {
+          "name": "permitted_use_established_by_document",
+          "type": "str",
+          "title": "Вид разрешенного использования"
+        },
+        {
+          "name": "ownership_type",
+          "type": "str",
+          "title": "Форма собственности"
+        },
+        {
+          "name": "cost_value",
+          "type": "float",
+          "title": "Кадастровая стоимость (руб.)"
+        },
+        {
+          "name": "cost_index",
+          "type": "float",
+          "title": "Удельный показатель кадастровой стоимости (руб./кв. м)"
+        }
+      ]
+    },
+    "36369": {
+      "titleKey": "cad_num",
+      "fields": [
+        {
+          "name": "build_record_type_value",
+          "type": "str",
+          "title": "Вид объекта недвижимости"
+        },
+        {
+          "name": "build_record_registration_date",
+          "type": "datetime",
+          "title": "Дата присвоения"
+        },
+        {
+          "name": "cad_num",
+          "type": "str",
+          "title": "Кадастровый номер"
+        },
+        {
+          "name": "quarter_cad_number",
+          "type": "str",
+          "title": "Кадастровый квартал"
+        },
+        {
+          "name": "readable_address",
+          "type": "str",
+          "title": "Адрес"
+        },
+        {
+          "name": "building_name",
+          "type": "str",
+          "title": "Наименование"
+        },
+        {
+          "name": "purpose",
+          "type": "str",
+          "title": "Назначение"
+        },
+        {
+          "name": "build_record_area",
+          "type": "float",
+          "title": "Площадь общая (кв. м)"
+        },
+        {
+          "name": "status",
+          "type": "str",
+          "title": "Статус"
+        },
+        {
+          "name": "ownership_type",
+          "type": "str",
+          "title": "Форма собственности"
+        },
+        {
+          "name": "cost_value",
+          "type": "float",
+          "title": "Кадастровая стоимость (руб.)"
+        },
+        {
+          "name": "cost_index",
+          "type": "float",
+          "title": "Удельный показатель кадастровой стоимости (руб./ кв. м)"
+        },
+        {
+          "name": "floors",
+          "type": "str",
+          "title": "Количество этажей (в том числе подземных)"
+        },
+        {
+          "name": "underground_floors",
+          "type": "str",
+          "title": "Количество подземных этажей"
+        },
+        {
+          "name": "materials",
+          "type": "str",
+          "title": "Материал стен"
+        },
+        {
+          "name": "year_built",
+          "type": "str",
+          "title": "Завершение строительства (г.)"
+        },
+        {
+          "name": "year_commisioning",
+          "type": "str",
+          "title": "Ввод в эксплуатацию (г.)"
+        },
+        {
+          "name": "cultural_heritage_val",
+          "type": "str",
+          "title": "Сведения о включении объекта недвижимости в единый государственный реестр объектов культурного наследия (памятников истории и культуры) народов Российской Федерации"
+        },
+        {
+          "name": "united_cad_number",
+          "type": "str",
+          "title": "Кадастровый номер единого недвижимого комплекса, в состав которого входит здание"
+        },
+        {
+          "name": "facility_cad_number",
+          "type": "str",
+          "title": "Кадастровый номер предприятия как имущественного комплекса, в состав которого входит здание (имущественное право на здание)"
+        }
+      ]
+    },
+    "36381": {
+      "titleKey": "cad_num",
+      "fields": [
+        {
+          "name": "obj_kind_value",
+          "type": "str",
+          "title": "Тип"
+        },
+        {
+          "name": "name",
+          "type": "str",
+          "title": "Наименование"
+        },
+        {
+          "name": "cad_num",
+          "type": "str",
+          "title": "Учетный номер"
+        },
+        {
+          "name": "cad_num_ko",
+          "type": "str",
+          "title": "Кадастровый округ"
+        },
+        {
+          "name": "cad_num_kr",
+          "type": "str",
+          "title": "Кадастровый район"
+        },
+        {
+          "name": "cnt_land",
+          "type": "float",
+          "title": "Количество земельных участков"
+        },
+        {
+          "name": "cnt_land_geom",
+          "type": "float",
+          "title": "с границами"
+        },
+        {
+          "name": "cnt_land_not_geom",
+          "type": "float",
+          "title": "без границ"
+        },
+        {
+          "name": "cnt_oks",
+          "type": "float",
+          "title": "Количество объектов капитального строительства"
+        },
+        {
+          "name": "cnt_oks_geom",
+          "type": "float",
+          "title": "с границами"
+        },
+        {
+          "name": "cnt_oks_not_geom",
+          "type": "float",
+          "title": "без границ"
+        },
+        {
+          "name": "cnt_enk",
+          "type": "float",
+          "title": "Количество единых недвижимых комплексов"
+        },
+        {
+          "name": "cnt_pik",
+          "type": "float",
+          "title": "Количество предприятий как имущественных комплексов"
+        }
+      ]
+    },
+    "36382": {
+      "titleKey": "cad_num",
+      "fields": [
+        {
+          "name": "obj_kind_value",
+          "type": "str",
+          "title": "Тип"
+        },
+        {
+          "name": "name",
+          "type": "str",
+          "title": "Наименование"
+        },
+        {
+          "name": "cad_num",
+          "type": "str",
+          "title": "Учетный номер"
+        },
+        {
+          "name": "cad_num_ko",
+          "type": "str",
+          "title": "Кадастровый округ"
+        },
+        {
+          "name": "cnt_kk",
+          "type": "float",
+          "title": "Количество кадастровых кварталов"
+        },
+        {
+          "name": "cnt_land",
+          "type": "float",
+          "title": "Количество земельных участков"
+        },
+        {
+          "name": "cnt_land_geom",
+          "type": "float",
+          "title": "с границами"
+        },
+        {
+          "name": "cnt_land_not_geom",
+          "type": "float",
+          "title": "без границ"
+        },
+        {
+          "name": "cnt_oks",
+          "type": "float",
+          "title": "Количество объектов капитального строительства"
+        },
+        {
+          "name": "cnt_oks_geom",
+          "type": "float",
+          "title": "с границами"
+        },
+        {
+          "name": "cnt_oks_not_geom",
+          "type": "float",
+          "title": "без границ"
+        },
+        {
+          "name": "cnt_enk",
+          "type": "float",
+          "title": "Количество единых недвижимых комплексов"
+        },
+        {
+          "name": "cnt_pik",
+          "type": "float",
+          "title": "Количество предприятий как имущественных комплексов"
+        }
+      ]
+    },
+    "36383": {
+      "titleKey": "cad_number",
+      "fields": [
+        {
+          "name": "object_type_value",
+          "type": "str",
+          "title": "Вид объекта недвижимости"
+        },
+        {
+          "name": "registration_date",
+          "type": "datetime",
+          "title": "Дата присвоения"
+        },
+        {
+          "name": "cad_number",
+          "type": "str",
+          "title": "Кадастровый номер"
+        },
+        {
+          "name": "quarter_cad_number",
+          "type": "str",
+          "title": "Кадастровый квартал"
+        },
+        {
+          "name": "address_readable_address",
+          "type": "str",
+          "title": "Адрес"
+        },
+        {
+          "name": "params_name",
+          "type": "str",
+          "title": "Наименование"
+        },
+        {
+          "name": "params_purpose",
+          "type": "str",
+          "title": "Назначение"
+        },
+        {
+          "name": "params_height",
+          "type": "float",
+          "title": "высота (м.)"
+        },
+        {
+          "name": "params_depth",
+          "type": "float",
+          "title": "глубина (м.)"
+        },
+        {
+          "name": "params_occurence_depth",
+          "type": "float",
+          "title": "глубина залегания (м.)"
+        },
+        {
+          "name": "params_extension",
+          "type": "float",
+          "title": "протяженность (м.)"
+        },
+        {
+          "name": "params_volume",
+          "type": "float",
+          "title": "объем (куб. м)"
+        },
+        {
+          "name": "params_built_up_area",
+          "type": "float",
+          "title": "Площадь застройки (кв. м)"
+        },
+        {
+          "name": "params_area",
+          "type": "float",
+          "title": "Площадь (кв. м)"
+        },
+        {
+          "name": "object_previously_posted",
+          "type": "str",
+          "title": "Статус"
+        },
+        {
+          "name": "ownership_type",
+          "type": "str",
+          "title": "Форма собственности"
+        },
+        {
+          "name": "cost_value",
+          "type": "float",
+          "title": "Кадастровая стоимость (руб.)"
+        },
+        {
+          "name": "cost_index",
+          "type": "float",
+          "title": "Удельный показатель кадастровой стоимости (руб./кв. м)"
+        },
+        {
+          "name": "params_floors",
+          "type": "str",
+          "title": "Количество этажей (в том числе подземных)"
+        },
+        {
+          "name": "params_underground_floors",
+          "type": "str",
+          "title": "Количество подземных этажей"
+        },
+        {
+          "name": "params_year_built",
+          "type": "str",
+          "title": "Завершение строительства"
+        },
+        {
+          "name": "params_year_commisioning",
+          "type": "str",
+          "title": "Ввод в эксплуатацию"
+        },
+        {
+          "name": "cultural_heritage_object",
+          "type": "str",
+          "title": "Сведения о включении объекта недвижимости в единый государственный реестр объектов культурного наследия (памятников истории и культуры) народов Российской Федерации"
+        },
+        {
+          "name": "united_cad_number",
+          "type": "str",
+          "title": "Кадастровый номер единого недвижимого комплекса, в состав которого входит сооружение"
+        },
+        {
+          "name": "facility_cad_number",
+          "type": "str",
+          "title": "Кадастровый номер предприятия как имущественного комплекса, в состав которого сооружение (имущественное право на здание) входит"
+        }
+      ]
+    },
+    "36384": {
+      "titleKey": "cad_num",
+      "fields": [
+        {
+          "name": "object_under_construction_record_record_type_value",
+          "type": "str",
+          "title": "Вид объекта недвижимости"
+        },
+        {
+          "name": "registration_date",
+          "type": "datetime",
+          "title": "Дата присвоения"
+        },
+        {
+          "name": "cad_num",
+          "type": "str",
+          "title": "Кадастровый номер"
+        },
+        {
+          "name": "quarter_cad_number",
+          "type": "str",
+          "title": "Кадастровый квартал"
+        },
+        {
+          "name": "readable_address",
+          "type": "str",
+          "title": "Адрес"
+        },
+        {
+          "name": "object_under_construction_record_name",
+          "type": "str",
+          "title": "Наименование"
+        },
+        {
+          "name": "height",
+          "type": "float",
+          "title": "Высота (м.)"
+        },
+        {
+          "name": "depth",
+          "type": "float",
+          "title": "Глубина (м.)"
+        },
+        {
+          "name": "occurence_depth",
+          "type": "float",
+          "title": "Глубина залегания (м.)"
+        },
+        {
+          "name": "extension",
+          "type": "float",
+          "title": "Протяжённость (м.)"
+        },
+        {
+          "name": "volume",
+          "type": "float",
+          "title": "Объем (куб. м)"
+        },
+        {
+          "name": "built_up_area",
+          "type": "float",
+          "title": "Площадь застройки (кв. м)"
+        },
+        {
+          "name": "common_data_status",
+          "type": "str",
+          "title": "Статус"
+        },
+        {
+          "name": "ownership_type",
+          "type": "str",
+          "title": "Форма собственности"
+        },
+        {
+          "name": "cost_value",
+          "type": "float",
+          "title": "Кадастровая стоимость (руб.)"
+        },
+        {
+          "name": "cost_index",
+          "type": "float",
+          "title": "Удельный показатель кадастровой стоимости (руб./ кв. м)"
+        },
+        {
+          "name": "degree_readiness",
+          "type": "str",
+          "title": "Степень готовности ОНС в процентах (%)"
+        },
+        {
+          "name": "purpose",
+          "type": "str",
+          "title": "Проектируемое значение основной характеристики"
+        },
+        {
+          "name": "facility_cad_number",
+          "type": "str",
+          "title": "Кадастровый номер предприятия как имущественного комплекса, если объект незавершенного строительства (имущественное право на объект незавершенного строительства) входит в состав предприятия как имущественного комплекса"
+        }
+      ]
+    },
+    "36940": {
+      "titleKey": "reg_numb_border",
+      "fields": [
+        {
+          "name": "reg_numb_border",
+          "type": "str",
+          "title": "Реестровый номер границы"
+        }
+      ]
+    },
+    "37158": {
+      "titleKey": "nominal_number",
+      "fields": [
+        {
+          "name": "nominal_number",
+          "type": "str",
+          "title": "Условный номер образуемого земельного участка"
+        },
+        {
+          "name": "area",
+          "type": "str",
+          "title": "Площадь образуемого земельного участка (кв. м)"
+        },
+        {
+          "name": "land_use_text",
+          "type": "str",
+          "title": "Вид разрешенного использования образуемого земельного участка"
+        },
+        {
+          "name": "brd_nmb",
+          "type": "str",
+          "title": "номер"
+        },
+        {
+          "name": "registration_date",
+          "type": "datetime",
+          "title": "дата"
+        },
+        {
+          "name": "document_name",
+          "type": "str",
+          "title": "документ"
+        },
+        {
+          "name": "document_number",
+          "type": "str",
+          "title": "номер"
+        },
+        {
+          "name": "document_date",
+          "type": "datetime",
+          "title": "дата"
+        },
+        {
+          "name": "document_issuer",
+          "type": "str",
+          "title": "орган власти, организация выдавшие документ"
+        }
+      ]
+    },
+    "38030": {
+      "titleKey": "name",
+      "fields": [
+        {
+          "name": "obj_kind_value",
+          "type": "str",
+          "title": "Тип"
+        },
+        {
+          "name": "name",
+          "type": "str",
+          "title": "Наименование"
+        },
+        {
+          "name": "cad_num",
+          "type": "str",
+          "title": "Учетный номер"
+        },
+        {
+          "name": "cnt_kr",
+          "type": "float",
+          "title": "Количество кадастровых районов"
+        },
+        {
+          "name": "cnt_kk",
+          "type": "float",
+          "title": "Количество кадастровых кварталов"
+        },
+        {
+          "name": "cnt_land",
+          "type": "float",
+          "title": "Количество земельных участков"
+        },
+        {
+          "name": "cnt_land_geom",
+          "type": "float",
+          "title": "c границами"
+        },
+        {
+          "name": "cnt_land_not_geom",
+          "type": "float",
+          "title": "без границ"
+        },
+        {
+          "name": "cnt_oks",
+          "type": "float",
+          "title": "Количество объектов капитального строительства"
+        },
+        {
+          "name": "cnt_oks_geom",
+          "type": "float",
+          "title": "с границами"
+        },
+        {
+          "name": "cnt_oks_not_geom",
+          "type": "float",
+          "title": "без границ"
+        },
+        {
+          "name": "cnt_enk",
+          "type": "float",
+          "title": "Количество единых недвижимых комплексов"
+        },
+        {
+          "name": "cnt_pik",
+          "type": "float",
+          "title": "Количество предприятий как имущественных комплексов"
+        }
+      ]
+    },
+    "38942": {
+      "titleKey": "brd_nmb",
+      "fields": [
+        {
+          "name": "content_restrict_encumbrances",
+          "type": "str",
+          "title": "Ограничения"
+        },
+        {
+          "name": "doc",
+          "type": "str",
+          "title": "Реквизиты решения об утверждении документации по планировке территории"
+        },
+        {
+          "name": "DOC_TYPE",
+          "type": "str",
+          "title": "документ"
+        },
+        {
+          "name": "DOC_NUMBER",
+          "type": "str",
+          "title": "номер"
+        },
+        {
+          "name": "DOC_DATE",
+          "type": "datetime",
+          "title": "дата"
+        },
+        {
+          "name": "DOC_GOV",
+          "type": "str",
+          "title": "орган власти, организация выдавшие документ"
+        }
+      ]
+    },
+    "38943": {
+      "titleKey": "address",
+      "fields": [
+        {
+          "name": "id",
+          "type": "str",
+          "title": "ID"
+        },
+        {
+          "name": "doc_guid",
+          "type": "str",
+          "title": "GUID"
+        },
+        {
+          "name": "doc_type",
+          "type": "str",
+          "title": "Наименование вида документа об утверждении схемы расположения земельного участка"
+        },
+        {
+          "name": "doc_gov",
+          "type": "str",
+          "title": "наименование уполномоченного органа"
+        },
+        {
+          "name": "doc_date",
+          "type": "datetime",
+          "title": "дата"
+        },
+        {
+          "name": "doc_number",
+          "type": "str",
+          "title": "номер"
+        },
+        {
+          "name": "cond_numbe",
+          "type": "str",
+          "title": "Условный номер образуемого земельного участка"
+        },
+        {
+          "name": "shape_area",
+          "type": "float",
+          "title": "Площадь (кв. м)"
+        },
+        {
+          "name": "address",
+          "type": "str",
+          "title": "Адрес или иное описание местоположения земельного участка"
+        },
+        {
+          "name": "kvartal_id",
+          "type": "str",
+          "title": "Кадастровый номер земельного участка, из которого в соответствии со схемой расположения земельного участка предусмотрено образование земельного участка"
+        },
+        {
+          "name": "name_zone",
+          "type": "str",
+          "title": "Территориальная зона, в границах которой образуется земельный участок"
+        },
+        {
+          "name": "category_code",
+          "type": "str",
+          "title": "Категория земель образуемого земельного"
+        },
+        {
+          "name": "utilization",
+          "type": "str",
+          "title": "Вид разрешенного использования образуемого земельного участка"
+        }
+      ]
+    },
+    "38944": {
+      "titleKey": null,
+      "fields": [
+        {
+          "name": "schema1",
+          "type": "str",
+          "title": "Тип"
+        },
+        {
+          "name": "name",
+          "type": "str",
+          "title": "Наименование объекта"
+        },
+        {
+          "name": "part_type",
+          "type": "str",
+          "title": "Тип части"
+        },
+        {
+          "name": "building",
+          "type": "str",
+          "title": "Наличие объектов капитального строительства"
+        }
+      ]
+    },
+    "38967": {
+      "titleKey": "process_ty_title",
+      "fields": [
+        {
+          "name": "sub_rf",
+          "type": "str",
+          "title": "Субъект РФ"
+        },
+        {
+          "name": "cad_distr",
+          "type": "str",
+          "title": "Кадастровый округ"
+        },
+        {
+          "name": "district",
+          "type": "str",
+          "title": "Район"
+        },
+        {
+          "name": "process_ty_title",
+          "type": "str",
+          "title": "Вид и степень развития негативного процесса"
+        },
+        {
+          "name": "index_map",
+          "type": "str",
+          "title": "Индекс"
+        },
+        {
+          "name": "shape_area",
+          "type": "float",
+          "title": "Площадь проявления негативного процесса, га"
+        },
+        {
+          "name": "zone_proya",
+          "type": "str",
+          "title": "Зона проявления"
+        },
+        {
+          "name": "process_ty",
+          "type": "str",
+          "title": "Тип"
+        },
+        {
+          "name": "recommend",
+          "type": "str",
+          "title": "Рекомендации по использованию земель"
+        },
+        {
+          "name": "year",
+          "type": "str",
+          "title": "Год обследования"
+        }
+      ]
+    },
+    "38979": {
+      "titleKey": null,
+      "fields": []
+    },
+    "38981": {
+      "titleKey": "Кадастровый номер",
+      "fields": [
+        {
+          "name": "auc_thrf",
+          "type": "str",
+          "title": "Ссылка на аукцион"
+        }
+      ]
+    },
+    "38998": {
+      "titleKey": "brd_nmb",
+      "fields": [
+        {
+          "name": "type",
+          "type": "str",
+          "title": "Вид"
+        },
+        {
+          "name": "brd_nmb",
+          "type": "str",
+          "title": "Реестровый номер"
+        }
+      ]
+    },
+    "39228": {
+      "titleKey": "terr_name",
+      "fields": [
+        {
+          "name": "kkaccountnumber",
+          "type": "str",
+          "title": "Учетный номер кадастрового квартала"
+        },
+        {
+          "name": "stateKKR",
+          "type": "str",
+          "title": "Статус выполнения комплексных кадастровых работ"
+        },
+        {
+          "name": "contract",
+          "type": "datetime",
+          "title": "Дата контракта на выполнение комплексных кадастровых работ"
+        },
+        {
+          "name": "contractNum",
+          "type": "str",
+          "title": "Номер контракта на выполнение комплексных кадастровых работ"
+        },
+        {
+          "name": "krstartdate",
+          "type": "datetime",
+          "title": "Дата начала комплексных кадастровых работ"
+        },
+        {
+          "name": "krenddate",
+          "type": "datetime",
+          "title": "Дата окончания комплексных кадастровых работ"
+        },
+        {
+          "name": "krcustomername",
+          "type": "str",
+          "title": "Наименование заказчика комплексных кадастровых работ"
+        },
+        {
+          "name": "krcustomeraddress",
+          "type": "str",
+          "title": "Адрес заказчика комплексных кадастровых работ"
+        },
+        {
+          "name": "krcustomeremail",
+          "type": "str",
+          "title": "Адрес электронной почты заказчика комплексных кадастровых работ"
+        },
+        {
+          "name": "krcustomerphone",
+          "type": "str",
+          "title": "Телефон заказчика комплексных кадастровых работ"
+        },
+        {
+          "name": "krcontractorname",
+          "type": "str",
+          "title": "Наименование юридического лица, с которым заключён контракт на выполнение комплексных кадастровых работ"
+        },
+        {
+          "name": "krsurveyorname",
+          "type": "str",
+          "title": "ФИО кадастрового инженера"
+        },
+        {
+          "name": "krsurveyoraddress",
+          "type": "str",
+          "title": "Адрес кадастрового инженера"
+        },
+        {
+          "name": "krsurveyoremail",
+          "type": "str",
+          "title": "Адрес электронной почты кадастрового инженера"
+        },
+        {
+          "name": "krsurveyorphone",
+          "type": "str",
+          "title": "Телефон кадастрового инженера"
+        },
+        {
+          "name": "krsurveyoratt",
+          "type": "str",
+          "title": "Номер аттестата кадастрового инженера"
+        },
+        {
+          "name": "krsurveyorattdate",
+          "type": "datetime",
+          "title": "Дата выдачи аттестата кадастрового инженера"
+        },
+        {
+          "name": "krsurveyorsroname",
+          "type": "str",
+          "title": "Наименование саморегулируемой организации, членом которой является кадастровый инженер"
+        },
+        {
+          "name": "typeKKR",
+          "type": "str",
+          "title": "Время выполнения работ/Место проведения работ/Виды работ"
+        }
+      ]
+    },
+    "39663": {
+      "titleKey": "cad_number",
+      "fields": [
+        {
+          "name": "type",
+          "type": "str",
+          "title": "Вид объекта недвижимости"
+        },
+        {
+          "name": "registration_date",
+          "type": "datetime",
+          "title": "Дата присвоения"
+        },
+        {
+          "name": "cad_number",
+          "type": "str",
+          "title": "Кадастровый номер"
+        },
+        {
+          "name": "quarter_cad_number",
+          "type": "str",
+          "title": "Кадастровый квартал"
+        },
+        {
+          "name": "readable_address",
+          "type": "str",
+          "title": "Адрес"
+        },
+        {
+          "name": "name",
+          "type": "str",
+          "title": "Наименование"
+        },
+        {
+          "name": "purpose",
+          "type": "str",
+          "title": "Назначение"
+        },
+        {
+          "name": "common_data_status",
+          "type": "str",
+          "title": "Статус"
+        },
+        {
+          "name": "cost_value",
+          "type": "float",
+          "title": "Кадастровая стоимость (руб.)"
+        },
+        {
+          "name": "facility_cad_number",
+          "type": "str",
+          "title": "Кадастровый номер предприятия как имущественного комплекса, если единый недвижимый комплекс (имущественное право на него) входит в состав предприятия как имущественного комплекса"
+        }
+      ]
+    },
+    "39664": {
+      "titleKey": "name",
+      "fields": [
+        {
+          "name": "type",
+          "type": "str",
+          "title": "Вид объекта недвижимости"
+        },
+        {
+          "name": "registration_date",
+          "type": "str",
+          "title": "Дата присвоения"
+        },
+        {
+          "name": "name",
+          "type": "str",
+          "title": "Наименование ПИК при наличии такого наименования"
+        },
+        {
+          "name": "purpose",
+          "type": "str",
+          "title": "Назначение ПИК"
+        },
+        {
+          "name": "cad_number",
+          "type": "str",
+          "title": "Кадастровый номер"
+        },
+        {
+          "name": "quarter_cad_number",
+          "type": "str",
+          "title": "Кадастровый квартал"
+        },
+        {
+          "name": "readable_address",
+          "type": "str",
+          "title": "Адрес"
+        },
+        {
+          "name": "common_data_status",
+          "type": "str",
+          "title": "Статус"
+        },
+        {
+          "name": "cost_value",
+          "type": "str",
+          "title": "Стоимость предприятия (руб.)"
+        }
+      ]
+    },
+    "472796": {
+      "titleKey": null,
+      "fields": []
+    },
+    "472798": {
+      "titleKey": null,
+      "fields": []
+    },
+    "472800": {
+      "titleKey": "brd_nmb",
+      "fields": [
+        {
+          "name": "brd_nmb",
+          "type": "str",
+          "title": "Реестровый номер"
+        }
+      ]
+    },
+    "472805": {
+      "titleKey": "brd_nmb",
+      "fields": [
+        {
+          "name": "brd_nmb",
+          "type": "str",
+          "title": "Реестровый номер"
+        }
+      ]
+    },
+    "472812": {
+      "titleKey": "brd_nmb",
+      "fields": [
+        {
+          "name": "brd_nmb",
+          "type": "str",
+          "title": "Реестровый номер"
+        }
+      ]
+    },
+    "472813": {
+      "titleKey": "brd_nmb",
+      "fields": [
+        {
+          "name": "brd_nmb",
+          "type": "str",
+          "title": "Реестровый номер границы"
+        }
+      ]
+    },
+    "472816": {
+      "titleKey": "brd_nmb",
+      "fields": [
+        {
+          "name": "brd_nmb",
+          "type": "str",
+          "title": "Реестровый номер границы"
+        }
+      ]
+    },
+    "472819": {
+      "titleKey": "reg_numb_border",
+      "fields": [
+        {
+          "name": "reg_numb_border",
+          "type": "str",
+          "title": "Реестровый номер границы"
+        }
+      ]
+    },
+    "472820": {
+      "titleKey": "reg_numb_border",
+      "fields": [
+        {
+          "name": "reg_numb_border",
+          "type": "str",
+          "title": "Реестровый номер границы"
+        }
+      ]
+    },
+    "472825": {
+      "titleKey": "reg_numb_border",
+      "fields": [
+        {
+          "name": "reg_numb_border",
+          "type": "str",
+          "title": "Реестровый номер границы"
+        }
+      ]
+    },
+    "472826": {
+      "titleKey": "reg_numb_border",
+      "fields": [
+        {
+          "name": "reg_numb_border",
+          "type": "str",
+          "title": "Реестровый номер границы"
+        }
+      ]
+    },
+    "472827": {
+      "titleKey": "reg_numb_border",
+      "fields": [
+        {
+          "name": "reg_numb_border",
+          "type": "str",
+          "title": "Реестровый номер границы"
+        }
+      ]
+    },
+    "472828": {
+      "titleKey": "reg_numb_border",
+      "fields": [
+        {
+          "name": "reg_numb_border",
+          "type": "str",
+          "title": "Реестровый номер границы"
+        }
+      ]
+    },
+    "472846": {
+      "titleKey": "brd_nmb",
+      "fields": [
+        {
+          "name": "brd_nmb",
+          "type": "str",
+          "title": "Реестровый номер границы"
+        }
+      ]
+    },
+    "472847": {
+      "titleKey": "reg_numb_border",
+      "fields": [
+        {
+          "name": "reg_numb_border",
+          "type": "str",
+          "title": "Реестровый номер границы"
+        }
+      ]
+    },
+    "472853": {
+      "titleKey": null,
+      "fields": []
+    },
+    "472860": {
+      "titleKey": null,
+      "fields": []
+    }
+  }
+}
